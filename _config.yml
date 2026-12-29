@@ -8,4 +8,4 @@ relative_links:
   collections: false
 readme_index:
   enabled: true
-  with_frontmatter: false
+  with_frontmatter: true
