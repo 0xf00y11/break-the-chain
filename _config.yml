@@ -2,6 +2,10 @@ title: 断链：安全事件的全周期应急响应
 description: 《断链：安全事件的全周期应急响应》书稿
 plugins:
   - jekyll-relative-links
+  - jekyll-readme-index
 relative_links:
   enabled: true
   collections: false
+readme_index:
+  enabled: true
+  with_frontmatter: false
