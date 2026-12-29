@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1200" height="660" fill="#ffffff"/>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="arw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cbd5e1"/></marker></defs>
+<text x="40" y="54" font-size="28" fill="#0f172a" font-weight="700" text-anchor="start" opacity="1.0">全周期：事前 · 事中 · 事后</text>
+<text x="40" y="82" font-size="15" fill="#64748b" font-weight="400" text-anchor="start" opacity="1.0">事前的活有没有人干，决定事中的每一步有多快</text>
+<rect x="40" y="112" width="352" height="66" rx="14" fill="#0d9488"/>
+<text x="62" y="155" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start" opacity="1.0">事前</text>
+<text x="370" y="152" font-size="14" fill="#ffffff" font-weight="400" text-anchor="end" opacity="0.85">把门关好</text>
+<rect x="40" y="194" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="40" y="194" width="6" height="44" rx="3" fill="#0d9488"/>
+<text x="64" y="222" font-size="13" fill="#0d9488" font-weight="700" text-anchor="start" opacity="1.0">01</text>
+<text x="96" y="223" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">资产与暴露面</text>
+<rect x="40" y="250" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="40" y="250" width="6" height="44" rx="3" fill="#0d9488"/>
+<text x="64" y="278" font-size="13" fill="#0d9488" font-weight="700" text-anchor="start" opacity="1.0">02</text>
+<text x="96" y="279" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">基线</text>
+<rect x="40" y="306" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="40" y="306" width="6" height="44" rx="3" fill="#0d9488"/>
+<text x="64" y="334" font-size="13" fill="#0d9488" font-weight="700" text-anchor="start" opacity="1.0">03</text>
+<text x="96" y="335" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">监控与日志</text>
+<rect x="40" y="362" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="40" y="362" width="6" height="44" rx="3" fill="#0d9488"/>
+<text x="64" y="390" font-size="13" fill="#0d9488" font-weight="700" text-anchor="start" opacity="1.0">04</text>
+<text x="96" y="391" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">预案与演练</text>
+<rect x="40" y="418" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="40" y="418" width="6" height="44" rx="3" fill="#0d9488"/>
+<text x="64" y="446" font-size="13" fill="#0d9488" font-weight="700" text-anchor="start" opacity="1.0">05</text>
+<text x="96" y="447" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">授权边界</text>
+<rect x="416" y="112" width="352" height="66" rx="14" fill="#2563eb"/>
+<text x="438" y="155" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start" opacity="1.0">事中</text>
+<text x="746" y="152" font-size="14" fill="#ffffff" font-weight="400" text-anchor="end" opacity="0.85">先断，再看</text>
+<rect x="416" y="194" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="416" y="194" width="6" height="44" rx="3" fill="#2563eb"/>
+<text x="440" y="222" font-size="13" fill="#2563eb" font-weight="700" text-anchor="start" opacity="1.0">01</text>
+<text x="472" y="223" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">发现</text>
+<rect x="416" y="250" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="416" y="250" width="6" height="44" rx="3" fill="#2563eb"/>
+<text x="440" y="278" font-size="13" fill="#2563eb" font-weight="700" text-anchor="start" opacity="1.0">02</text>
+<text x="472" y="279" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">遏制</text>
+<rect x="416" y="306" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="416" y="306" width="6" height="44" rx="3" fill="#2563eb"/>
+<text x="440" y="334" font-size="13" fill="#2563eb" font-weight="700" text-anchor="start" opacity="1.0">03</text>
+<text x="472" y="335" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">排查</text>
+<rect x="416" y="362" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="416" y="362" width="6" height="44" rx="3" fill="#2563eb"/>
+<text x="440" y="390" font-size="13" fill="#2563eb" font-weight="700" text-anchor="start" opacity="1.0">04</text>
+<text x="472" y="391" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">清除</text>
+<rect x="416" y="418" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="416" y="418" width="6" height="44" rx="3" fill="#2563eb"/>
+<text x="440" y="446" font-size="13" fill="#2563eb" font-weight="700" text-anchor="start" opacity="1.0">05</text>
+<text x="472" y="447" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">恢复</text>
+<rect x="792" y="112" width="352" height="66" rx="14" fill="#7c3aed"/>
+<text x="814" y="155" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start" opacity="1.0">事后</text>
+<text x="1122" y="152" font-size="14" fill="#ffffff" font-weight="400" text-anchor="end" opacity="0.85">改东西，不只是写报告</text>
+<rect x="792" y="194" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="792" y="194" width="6" height="44" rx="3" fill="#7c3aed"/>
+<text x="816" y="222" font-size="13" fill="#7c3aed" font-weight="700" text-anchor="start" opacity="1.0">01</text>
+<text x="848" y="223" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">复盘</text>
+<rect x="792" y="250" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="792" y="250" width="6" height="44" rx="3" fill="#7c3aed"/>
+<text x="816" y="278" font-size="13" fill="#7c3aed" font-weight="700" text-anchor="start" opacity="1.0">02</text>
+<text x="848" y="279" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">改进落地</text>
+<rect x="792" y="306" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="792" y="306" width="6" height="44" rx="3" fill="#7c3aed"/>
+<text x="816" y="334" font-size="13" fill="#7c3aed" font-weight="700" text-anchor="start" opacity="1.0">03</text>
+<text x="848" y="335" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">演练</text>
+<rect x="792" y="362" width="352" height="44" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+<rect x="792" y="362" width="6" height="44" rx="3" fill="#7c3aed"/>
+<text x="816" y="390" font-size="13" fill="#7c3aed" font-weight="700" text-anchor="start" opacity="1.0">04</text>
+<text x="848" y="391" font-size="18" fill="#1e293b" font-weight="400" text-anchor="start" opacity="1.0">规则迭代</text>
+<path d="M 968 420 V 505 H 216 V 468" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arw)"/>
+<text x="592" y="538" font-size="14" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">回补暴露面 · 改进项反馈 → 事前</text>
+<text x="600" y="606" font-size="14" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">阶段之间不是串行：遏制时发现第二台机器，就退回检测；根除失败再退一步。</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="300" viewBox="0 0 1240 300" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1240" height="300" fill="#ffffff"/>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="arw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cbd5e1"/></marker></defs>
+<text x="40" y="44" font-size="26" fill="#0f172a" font-weight="700" text-anchor="start" opacity="1.0">PDCERF：六步与每步产出</text>
+<text x="40" y="72" font-size="14" fill="#64748b" font-weight="400" text-anchor="start" opacity="1.0">每步都要有能拿出来的东西，没有产出等于没做</text>
+<path d="M 40,104 L 210,104 L 244,156.0 L 210,208 L 40,208 L 66,156.0 Z" fill="#0d9488"/>
+<text x="148.0" y="144" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">P · 准备</text>
+<text x="148.0" y="174" font-size="12" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.9">预案 · 清单 · 授权</text>
+<path d="M 230,104 L 400,104 L 434,156.0 L 400,208 L 230,208 L 256,156.0 Z" fill="#2563eb"/>
+<text x="338.0" y="144" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">D · 检测</text>
+<text x="338.0" y="174" font-size="12" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.9">事件单 · 时间线 · 定级</text>
+<path d="M 420,104 L 590,104 L 624,156.0 L 590,208 L 420,208 L 446,156.0 Z" fill="#2563eb"/>
+<text x="528.0" y="144" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">C · 遏制</text>
+<text x="528.0" y="174" font-size="12" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.9">隔离记录 · 影响说明</text>
+<path d="M 610,104 L 780,104 L 814,156.0 L 780,208 L 610,208 L 636,156.0 Z" fill="#2563eb"/>
+<text x="718.0" y="144" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">E · 根除</text>
+<text x="718.0" y="174" font-size="12" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.9">根除清单 · 验证记录</text>
+<path d="M 800,104 L 970,104 L 1004,156.0 L 970,208 L 800,208 L 826,156.0 Z" fill="#7c3aed"/>
+<text x="908.0" y="144" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">R · 恢复</text>
+<text x="908.0" y="174" font-size="12" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.9">恢复检查单 · 观察窗</text>
+<path d="M 990,104 L 1160,104 L 1194,156.0 L 1160,208 L 990,208 L 1016,156.0 Z" fill="#7c3aed"/>
+<text x="1098.0" y="144" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">F · 跟进</text>
+<text x="1098.0" y="174" font-size="12" fill="#ffffff" font-weight="400" text-anchor="middle" opacity="0.9">复盘报告 · 改进台账</text>
+<text x="600" y="252" font-size="13" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">与 SANS PICERL 同构（D ↔ I 识别，F ↔ L 经验总结）；NIST r2 把 C / E / R 合成一步</text>
+</svg>

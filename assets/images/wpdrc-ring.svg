@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="720" viewBox="0 0 880 720" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="880" height="720" fill="#ffffff"/>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="arw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cbd5e1"/></marker></defs>
+<text x="440" y="44" font-size="26" fill="#0f172a" font-weight="700" text-anchor="middle" opacity="1.0">WPDRRC：六环节与三要素</text>
+<text x="440" y="72" font-size="14" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">中国「八六三」信息安全专家组的体系模型</text>
+<path d="M 531.2 179.1 A 208 208 0 0 1 556.3 193.6" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arw)"/>
+<path d="M 647.5 351.5 A 208 208 0 0 1 647.5 380.5" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arw)"/>
+<path d="M 556.3 538.4 A 208 208 0 0 1 531.2 552.9" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arw)"/>
+<path d="M 348.8 552.9 A 208 208 0 0 1 323.7 538.4" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arw)"/>
+<path d="M 232.5 380.5 A 208 208 0 0 1 232.5 351.5" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arw)"/>
+<path d="M 323.7 193.6 A 208 208 0 0 1 348.8 179.1" fill="none" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arw)"/>
+<circle cx="440.0" cy="158.0" r="54" fill="#0d9488"/>
+<text x="440" y="154" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">W</text>
+<text x="440" y="180" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="1.0">预警</text>
+<circle cx="620.1" cy="262.0" r="54" fill="#0d9488"/>
+<text x="620" y="258" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">P</text>
+<text x="620" y="284" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="1.0">保护</text>
+<circle cx="620.1" cy="470.0" r="54" fill="#2563eb"/>
+<text x="620" y="466" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">D</text>
+<text x="620" y="492" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="1.0">检测</text>
+<circle cx="440.0" cy="574.0" r="54" fill="#2563eb"/>
+<text x="440" y="570" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">R</text>
+<text x="440" y="596" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="1.0">响应</text>
+<circle cx="259.9" cy="470.0" r="54" fill="#7c3aed"/>
+<text x="260" y="466" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">R</text>
+<text x="260" y="492" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="1.0">恢复</text>
+<circle cx="259.9" cy="262.0" r="54" fill="#475569"/>
+<text x="260" y="258" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle" opacity="1.0">C</text>
+<text x="260" y="284" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle" opacity="1.0">反击</text>
+<circle cx="440" cy="366" r="76" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="440" y="326" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">三要素</text>
+<text x="440" y="360" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle" opacity="1.0">人员</text>
+<text x="440" y="386" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle" opacity="1.0">策略</text>
+<text x="440" y="412" font-size="18" fill="#1e293b" font-weight="700" text-anchor="middle" opacity="1.0">技术</text>
+<text x="440" y="690" font-size="13" fill="#64748b" font-weight="400" text-anchor="middle" opacity="1.0">反击：只在合法合规前提下溯源、取证、固证、依法追责 —— 不写私下攻击报复</text>
+</svg>

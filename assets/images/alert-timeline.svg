@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1200" height="640" fill="#ffffff"/>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="arw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cbd5e1"/></marker></defs>
+<text x="40" y="44" font-size="26" fill="#0f172a" font-weight="700" text-anchor="start" opacity="1.0">02:17 一夜时间线（生成场景）</text>
+<text x="40" y="72" font-size="14" fill="#64748b" font-weight="400" text-anchor="start" opacity="1.0">每一格：时间 · 发生了什么 · 归属阶段</text>
+<line x1="150" y1="100" x2="150" y2="542" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="150" cy="114" r="5" fill="#64748b"/>
+<text x="132" y="121" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">02:17</text>
+<text x="176" y="121" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">收到「首页 md5 变化」告警</text>
+<text x="1148" y="121" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">发现</text>
+<circle cx="150" cy="160" r="5" fill="#64748b"/>
+<text x="132" y="167" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">02:19</text>
+<text x="176" y="167" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">值班回应：我看下</text>
+<text x="1148" y="167" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">接单</text>
+<circle cx="150" cy="206" r="5" fill="#64748b"/>
+<text x="132" y="213" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">02:26</text>
+<text x="176" y="213" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">确认源码尾部被插入隐藏 iframe</text>
+<text x="1148" y="213" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">迹象</text>
+<circle cx="150" cy="252" r="5" fill="#64748b"/>
+<text x="132" y="259" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">02:31</text>
+<text x="176" y="259" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">看响应头 + 直连源站，排除 CDN 缓存</text>
+<text x="1148" y="259" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">复核</text>
+<circle cx="150" cy="298" r="5" fill="#64748b"/>
+<text x="132" y="305" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">02:40</text>
+<text x="176" y="305" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">定性：首页被篡改挂马；有人主张先删了</text>
+<text x="1148" y="305" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">定级</text>
+<rect x="126" y="322" width="1030" height="40" rx="9" fill="#fff7ed" stroke="#ea580c" stroke-opacity="0.5"/>
+<circle cx="150" cy="344" r="8" fill="#ea580c"/>
+<text x="132" y="351" font-size="15" fill="#0f172a" font-weight="700" text-anchor="end" opacity="1.0">02:41</text>
+<text x="176" y="351" font-size="16" fill="#0f172a" font-weight="600" text-anchor="start" opacity="1.0">拦下：先别删 —— 整晚唯一没做错的决定</text>
+<text x="1148" y="351" font-size="12" fill="#ea580c" font-weight="600" text-anchor="end" opacity="1.0">关键判断</text>
+<circle cx="150" cy="390" r="5" fill="#64748b"/>
+<text x="132" y="397" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">02:55</text>
+<text x="176" y="397" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">访问日志定位 01:52 upload.php POST 200</text>
+<text x="1148" y="397" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">找入口</text>
+<circle cx="150" cy="436" r="5" fill="#64748b"/>
+<text x="132" y="443" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">03:20</text>
+<text x="176" y="443" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">打包文件/日志/进程，算校验值，记第一条时间线</text>
+<text x="1148" y="443" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">留证</text>
+<circle cx="150" cy="482" r="5" fill="#64748b"/>
+<text x="132" y="489" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">04:00</text>
+<text x="176" y="489" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">关上传接口、换首页、改口令</text>
+<text x="1148" y="489" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">遏制</text>
+<circle cx="150" cy="528" r="5" fill="#64748b"/>
+<text x="132" y="535" font-size="15" fill="#475569" font-weight="700" text-anchor="end" opacity="1.0">05:30</text>
+<text x="176" y="535" font-size="16" fill="#334155" font-weight="400" text-anchor="start" opacity="1.0">第一版报告</text>
+<text x="1148" y="535" font-size="12" fill="#94a3b8" font-weight="600" text-anchor="end" opacity="1.0">报告</text>
+</svg>
