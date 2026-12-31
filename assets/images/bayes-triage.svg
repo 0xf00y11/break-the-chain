@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="470" viewBox="0 0 1240 470" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1240" height="470" fill="#ffffff"/>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="arwR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="40" y="46" font-size="26" font-weight="700" fill="#0f172a">一万条告警里的真假分叉：基础率怎么把精确率压到一半</text>
+<text x="40" y="74" font-size="14" fill="#64748b">一天 10000 条告警，真事 100 条（基础率 1%）；检测器召回 99%、误报率 1%</text>
+<rect x="500" y="100" width="240" height="64" rx="10" fill="#334155" stroke="#334155" stroke-width="1.5"/>
+<text x="620.0" y="128.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">一天 10000 条告警</text>
+<text x="620.0" y="150.0" font-size="12" fill="#ffffff" opacity="0.92" text-anchor="middle">基础率 P(H) = 1%</text>
+<rect x="200" y="210" width="300" height="66" rx="10" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="350.0" y="239.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">真出事 100 条</text>
+<text x="350.0" y="261.0" font-size="12" fill="#ffffff" opacity="0.92" text-anchor="middle">P(H) = 1%</text>
+<rect x="740" y="210" width="300" height="66" rx="10" fill="#64748b" stroke="#64748b" stroke-width="1.5"/>
+<text x="890.0" y="239.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">没出事 9900 条</text>
+<text x="890.0" y="261.0" font-size="12" fill="#ffffff" opacity="0.92" text-anchor="middle">P(¬H) = 99%</text>
+<path d="M 560,164 V 186 H 350 V 208" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arw)"/>
+<path d="M 680,164 V 186 H 890 V 208" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arw)"/>
+<text x="470" y="182" font-size="12" fill="#64748b" text-anchor="middle">P(H) = 1%</text>
+<text x="780" y="182" font-size="12" fill="#64748b" text-anchor="middle">P(¬H) = 99%</text>
+<rect x="90" y="322" width="200" height="74" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="190.0" y="355.0" font-size="17" font-weight="700" fill="#0f766e" text-anchor="middle">命中 TP 99</text>
+<text x="190.0" y="377.0" font-size="12" fill="#0f766e" opacity="0.92" text-anchor="middle">P(E|H) = 99%</text>
+<rect x="310" y="322" width="190" height="74" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="405.0" y="355.0" font-size="17" font-weight="700" fill="#b91c1c" text-anchor="middle">漏报 FN 1</text>
+<text x="405.0" y="377.0" font-size="12" fill="#b91c1c" opacity="0.92" text-anchor="middle">1% 没抓到</text>
+<rect x="740" y="322" width="190" height="74" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="835.0" y="355.0" font-size="17" font-weight="700" fill="#b91c1c" text-anchor="middle">误报 FP 99</text>
+<text x="835.0" y="377.0" font-size="12" fill="#b91c1c" opacity="0.92" text-anchor="middle">P(E|¬H) = 1%</text>
+<rect x="950" y="322" width="200" height="74" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1050.0" y="355.0" font-size="17" font-weight="700" fill="#334155" text-anchor="middle">正确忽略 9801</text>
+<text x="1050.0" y="377.0" font-size="12" fill="#64748b" opacity="0.92" text-anchor="middle">99% 的噪声</text>
+<path d="M 310,276 V 298 H 190 V 320" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arw)"/>
+<path d="M 390,276 V 298 H 405 V 320" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arw)"/>
+<path d="M 850,276 V 298 H 835 V 320" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arw)"/>
+<path d="M 930,276 V 298 H 1050 V 320" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arw)"/>
+<text x="620" y="434" font-size="15" fill="#0f172a" text-anchor="middle" font-weight="700">精确率 PPV = TP / (TP + FP) = 99 / (99 + 99) = 50%</text>
+<text x="620" y="456" font-size="12" fill="#64748b" text-anchor="middle">检测器参数不变，基础率越低，精确率越低——这就是为什么夜里第一道判断最贵</text>
+</svg>

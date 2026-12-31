@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="430" viewBox="0 0 1240 430" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1240" height="430" fill="#ffffff"/>
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="arwR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="40" y="46" font-size="26" font-weight="700" fill="#0f172a">攻击图与最小割：预算有限，断在哪一条边</text>
+<text x="40" y="74" font-size="14" fill="#64748b">点 = 主机 / 账号 / 数据，边 = 能从这里走到那里；入口是 s，核心资产是 t</text>
+<rect x="40" y="170" width="130" height="58" rx="10" fill="#334155" stroke="#334155" stroke-width="1.5"/>
+<text x="105.0" y="205.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">互联网 s</text>
+<rect x="250" y="170" width="180" height="58" rx="10" fill="#0d9488" stroke="#0d9488" stroke-width="1.5"/>
+<text x="340.0" y="195.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">公网 Redis</text>
+<text x="340.0" y="217.0" font-size="12" fill="#ffffff" opacity="0.92" text-anchor="middle">DMZ，6379 对外</text>
+<rect x="500" y="84" width="190" height="58" rx="10" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="595.0" y="119.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">办公终端 B</text>
+<rect x="500" y="278" width="190" height="58" rx="10" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="595.0" y="313.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">测试机 C</text>
+<rect x="750" y="170" width="190" height="58" rx="10" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="845.0" y="205.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">文件服务器 D</text>
+<rect x="1000" y="170" width="150" height="58" rx="10" fill="#7c3aed" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1075.0" y="195.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">数据库 t</text>
+<text x="1075.0" y="217.0" font-size="12" fill="#ffffff" opacity="0.92" text-anchor="middle">核心资产</text>
+<path d="M 250,199 H 392" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arw)"/>
+<path d="M 430,186 L 478,132" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arw)"/>
+<path d="M 430,212 L 478,266" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arw)"/>
+<path d="M 640,132 L 738,186" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arw)"/>
+<path d="M 640,266 L 738,212" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arw)"/>
+<path d="M 940,199 H 1008" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arw)"/>
+<path d="M 170,199 H 248" stroke="#dc2626" stroke-width="4" fill="none" marker-end="url(#arwR)"/>
+<rect x="138" y="120" width="142" height="30" rx="6" fill="#fef2f2" stroke="#dc2626"/>
+<text x="209" y="140" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="middle">最小割：1 条边</text>
+<rect x="232" y="154" width="216" height="90" rx="12" fill="none" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="448" y="134" font-size="12" fill="#0d9488" text-anchor="end">介数中心性最高</text>
+<text x="620" y="372" font-size="13" fill="#0f172a" text-anchor="middle">两条路径都经过 Redis：s → Redis → 办公终端 → D → t 与 s → Redis → 测试机 → D → t</text>
+<text x="620" y="396" font-size="13" fill="#64748b" text-anchor="middle">最小割不止一个：s→Redis 和 D→t 各是一条单边割，选哪个看谁的加固代价小、对业务影响小</text>
+</svg>
