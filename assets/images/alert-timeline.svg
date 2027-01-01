@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
 <rect width="1200" height="640" fill="#ffffff"/>
 <defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker><marker id="arw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#cbd5e1"/></marker></defs>
-<text x="40" y="44" font-size="26" fill="#0f172a" font-weight="700" text-anchor="start" opacity="1.0">02:17 一夜时间线（生成场景）</text>
+<text x="40" y="44" font-size="26" fill="#0f172a" font-weight="700" text-anchor="start" opacity="1.0">02:17 一夜时间线（按典型场景还原）</text>
 <text x="40" y="72" font-size="14" fill="#64748b" font-weight="400" text-anchor="start" opacity="1.0">每一格：时间 · 发生了什么 · 归属阶段</text>
 <line x1="150" y1="100" x2="150" y2="542" stroke="#cbd5e1" stroke-width="2"/>
 <circle cx="150" cy="114" r="5" fill="#64748b"/>
