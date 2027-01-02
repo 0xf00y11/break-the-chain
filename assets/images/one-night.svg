@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="470" viewBox="0 0 1240 470" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+<rect width="1240" height="470" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker></defs>
+<text x="40" y="44" font-size="26" font-weight="700" fill="#0f172a">那一夜：他们用 37 分钟，我们到第 123 分钟才关上门</text>
+<text x="40" y="72" font-size="14" fill="#64748b">22:07 到 00:10 之间，有 93 分钟我们不知道它发生过</text>
+
+<line x1="60" y1="120" x2="1140" y2="120" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<g font-size="12" fill="#64748b" text-anchor="middle">
+<line x1="60" y1="114" x2="60" y2="126" stroke="#94a3b8"/><text x="60" y="108">22:00</text>
+<line x1="228" y1="114" x2="228" y2="126" stroke="#94a3b8"/><text x="228" y="108">23:00</text>
+<line x1="396" y1="114" x2="396" y2="126" stroke="#94a3b8"/><text x="396" y="108">00:00</text>
+<line x1="564" y1="114" x2="564" y2="126" stroke="#94a3b8"/><text x="564" y="108">01:00</text>
+<line x1="732" y1="114" x2="732" y2="126" stroke="#94a3b8"/><text x="732" y="108">02:00</text>
+<line x1="900" y1="114" x2="900" y2="126" stroke="#94a3b8"/><text x="900" y="108">03:00</text>
+<line x1="1068" y1="114" x2="1068" y2="126" stroke="#94a3b8"/><text x="1068" y="108">04:00</text>
+</g>
+
+<text x="40" y="168" font-size="14" font-weight="700" fill="#dc2626" text-anchor="end">攻击者</text>
+<rect x="79.6" y="148" width="103.6" height="38" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="131" y="171" font-size="12" fill="#991b1b" text-anchor="middle">37 分钟</text>
+<text x="79.6" y="208" font-size="12.5" fill="#991b1b">22:07 登录 → 22:20 落文件 → 22:31 外连 → 22:40 横向 → 22:44 登库</text>
+<line x1="79.6" y1="148" x2="79.6" y2="136" stroke="#dc2626" stroke-dasharray="3 3"/>
+<line x1="183.2" y1="186" x2="183.2" y2="196" stroke="#dc2626" stroke-dasharray="3 3"/>
+
+<text x="40" y="278" font-size="14" font-weight="700" fill="#0d9488" text-anchor="end">我们</text>
+<line x1="79.6" y1="262" x2="340" y2="262" stroke="#cbd5e1" stroke-width="18" stroke-dasharray="6 6" opacity="0.9"/>
+<text x="210" y="290" font-size="12.5" fill="#94a3b8" text-anchor="middle">93 分钟：没人知道</text>
+<line x1="340" y1="262" x2="424" y2="262" stroke="#0d9488" stroke-width="18"/>
+<text x="382" y="246" font-size="12.5" fill="#0d9488" text-anchor="middle">30 分钟</text>
+<text x="340" y="316" font-size="12.5" fill="#0f766e">23:40 接报 → 00:10 关掉东西向</text>
+
+<circle cx="541.6" cy="262" r="7" fill="#0d9488"/>
+<text x="541.6" y="246" font-size="12.5" fill="#0f766e" text-anchor="middle">00:52 看到 secure 那一行：方向翻转</text>
+<circle cx="796" cy="262" r="7" fill="#0d9488"/>
+<text x="796" y="290" font-size="12.5" fill="#0f766e" text-anchor="middle">02:50 内存取完（两份 + 哈希）</text>
+<circle cx="1068" cy="262" r="7" fill="#0d9488"/>
+<text x="1068" y="246" font-size="12.5" fill="#0f766e" text-anchor="middle">04:00 扩线：一个入口账号，3 台机器</text>
+
+<rect x="40" y="356" width="360" height="76" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="60" y="384" font-size="15" font-weight="700" fill="#0d9488">先关向西的门，再翻日志</text>
+<text x="60" y="408" font-size="12.5" fill="#334155">不重启、不删文件、先断东西向；动作先于阅读</text>
+
+<rect x="440" y="356" width="360" height="76" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="460" y="384" font-size="15" font-weight="700" fill="#2563eb">取证按易失性排，不按重要性排</text>
+<text x="460" y="408" font-size="12.5" fill="#334155">内存 → 连接与进程 → 临时文件 → 日志 → 磁盘</text>
+
+<rect x="840" y="356" width="360" height="76" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="860" y="384" font-size="15" font-weight="700" fill="#7c3aed">先看能劈开假设的那条</text>
+<text x="860" y="408" font-size="12.5" fill="#334155">一条最早的日志，胜过一条最显眼的日志</text>
+</svg>
